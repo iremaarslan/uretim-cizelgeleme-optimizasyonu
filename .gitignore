@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# PuLP / CBC gecici dosyalari
+*.lp
+*.mps
+*.sol
+
+# Isletim sistemi
+.DS_Store
+Thumbs.db
