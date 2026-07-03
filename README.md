@@ -1,6 +1,6 @@
 # 🏭 Üretim Çizelgeleme Optimizasyonu — Makespan Minimizasyonu (MILP)
 
-> **Seviye:** 🔴 Zor
+
 > **Alan:** Yöneylem Araştırması · Optimizasyon · Üretim Çizelgeleme
 > **Araçlar:** Python · **PuLP (MILP)** · CBC çözücü · pandas · matplotlib
 
